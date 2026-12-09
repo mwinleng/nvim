@@ -1,3 +1,3 @@
-These are my nvim dots to clone;
+These are my nvim dots.
 
-git clone https://github.com/mwinleng/nvim
+`git clone https://github.com/mwinleng/nvim`
